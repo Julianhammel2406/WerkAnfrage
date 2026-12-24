@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>WerkAnfrage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f3f7;
+      padding: 20px;
+      color: #172033;
+    }
+    main {
+      max-width: 480px;
+      margin: 20px auto;
+      background: white;
+      padding: 24px;
+      border-radius: 16px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    button {
+      background: #173b70;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>WerkAnfrage</h1>
+    <p>Deine Fahrzeugaufbereitung anfragen.</p>
+
+    <form onsubmit="event.preventDefault();
+      alert('Demo erfolgreich! Es wurde nichts versendet.');">
+      <input placeholder="Dein Name" required>
+      <input type="email" placeholder="E-Mail" required>
+      <input placeholder="Fahrzeugmodell" required>
+
+      <select required>
+        <option value="">Leistung auswählen</option>
+        <option>Innenreinigung</option>
+        <option>Außenaufbereitung</option>
+        <option>Komplettaufbereitung</option>
+        <option>Politur</option>
+      </select>
+
+      <textarea placeholder="Was soll gemacht werden?"
+        rows="4"></textarea>
+
+      <button type="submit">Anfrage testen</button>
+    </form>
+  </main>
+</body>
+</html>
